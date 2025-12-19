@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Weather App</h1>
+    </header>
+    
+    <main>
+        <div class="text">
+            <p>Check the current weather in your city!</p>
+        </div>
+        <!-- form-->
+        <form id="weather-form">
+            <input type="text" id="city-input" placeholder="Enter city name" required>
+            <button type="submit">Get Weather</button><br>
+            <div id="weather-result">
+                <!-- Weather results will be displayed here -->
+                <h2 id="cityName"></h2>
+                <p id="temperature"></p>
+                <p id="description"></p>
+                <img id="weather-icon" src="" >
+
+            </div>
+        </form>
+        <div class="text">
+            <p>Weather data provided by OpenWeatherMap</p>
+        </div>
+
+
+    </main>
+    <footer>
+        <p>&copy; 2025 Weather</p>
+    </footer>
+
+</body>
+
+</html>
